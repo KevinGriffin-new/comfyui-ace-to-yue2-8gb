@@ -1,0 +1,29 @@
+Salt on the Wind — ACE-to-YuE2 test, workstation-lewis, 2026-12-26
+Seed: 1226 (ABC generation, ACE music codes, YuE2 KSampler, ACE KSampler)
+Max duration: 55 s (plan duration 50 s). Output: 54.24 s, 48 kHz stereo.
+Plan mode: use supplied plan
+bpm: 120
+keyscale: G major
+timesignature: 4
+
+Caption / style:
+Upbeat coastal road-trip folk-rock pub anthem, 120 BPM, 4/4 time, G major, English. Warm, slightly gritty male lead vocal, joined by a hearty group of friends singing along on the chorus. Instrumentation: crisp strummed acoustic guitar, bright fiddle and mandolin accents, warm upright bass, driving stomp-and-clap drums, light tambourine. Intro: two bars of strummed acoustic guitar with a fiddle pickup. Verse: steady acoustic strum, walking upright bass and hand-clap groove. Chorus: full band lifts with stomps, claps, a catchy fiddle hook and gang vocals singing the hook together. Ends on a quick shouted tag and one final big strum. Live pub-room sound, natural, warm and punchy.
+
+Lyrics:
+[intro]
+
+[verse]
+Windows down and the salt wind blowing
+Radio loud and the coast road glowing
+Coffee in a paper cup, the tide rolls in
+Shake the dust off, let the weekend begin
+
+[chorus]
+Sing it loud, sing it down the shoreline
+Every mile belongs to us tonight
+Hands on the wheel and the chorus rising
+Salt on the wind and the headlights bright
+
+[outro]
+Hey! Salt on the wind!
+One more mile, sing it again!
